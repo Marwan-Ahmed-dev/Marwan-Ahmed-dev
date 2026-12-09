@@ -18,7 +18,7 @@
 
 ## About
 
-I'm a **Flutter/Dart** developer in Cairo, Egypt. I build cross-platform mobile apps and integrate **Firebase** for auth, data, and backend services. I've shipped a client app to **Google Play**.
+I'm a **Flutter/Dart** developer in Cairo, Egypt. I build cross-platform mobile apps and integrate **Firebase** for auth, data, and backend services. I've shipped a client app to **Google Play**, and I'm open to **junior Flutter roles, remote**.
 
 **Portfolio:** [marwanahmedportfoio.web.app](https://marwanahmedportfoio.web.app)
 
@@ -26,11 +26,9 @@ I'm a **Flutter/Dart** developer in Cairo, Egypt. I build cross-platform mobile 
 
 ## Stack
 
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-<img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<p>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" /> <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" /> <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
 
 ---
 
@@ -40,11 +38,4 @@ I'm a **Flutter/Dart** developer in Cairo, Egypt. I build cross-platform mobile 
 |------|---------|
 | [encriptly](https://github.com/Marwan-Ahmed-dev/encriptly) | Cyberpunk-themed cryptography Flutter app — classical ciphers, AI-assisted cryptanalysis, learning, and QR tools. |
 | [KaiClaw](https://github.com/Marwan-Ahmed-dev/KaiClaw) | Flutter control panel for the Kaiowa AI assistant — chat, uploads, voice, skills, and webhooks. |
-| [Interna-demo](https://github.com/Marwan-Ahmed-dev/Interna-demo) | Live demo of Interna, a university internship platform: private-CV applications, university-verified companies, and an admin console with audit trail. |
-
----
-
-## Connect
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-marwanahmedportfoio.web.app-4285F4?style=for-the-badge&logo=firebase&logoColor=white)](https://marwanahmedportfoio.web.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-marwan--ahmed--abdelrehem-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marwan-ahmed-abdelrehem/)
+| [Interna-demo](https://github.com/Marwan-Ahmed-dev/Interna-demo) | Live demo of Interna, a university internship platform: private-CV applications, university-verified companies, and an admin console with audit trail. [Live site](https://marwan-ahmed-dev.github.io/Interna-demo/) |
