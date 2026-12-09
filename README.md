@@ -40,7 +40,7 @@ I'm a **Flutter/Dart** developer in Cairo, Egypt. I build cross-platform mobile 
 |------|---------|
 | [encriptly](https://github.com/Marwan-Ahmed-dev/encriptly) | Cyberpunk-themed cryptography Flutter app — classical ciphers, AI-assisted cryptanalysis, learning, and QR tools. |
 | [KaiClaw](https://github.com/Marwan-Ahmed-dev/KaiClaw) | Flutter control panel for the Kaiowa AI assistant — chat, uploads, voice, skills, and webhooks. |
-| [Tovix](https://github.com/Marwan-Ahmed-dev/Tovix) | Tovix Games studio website. |
+| [Interna-demo](https://github.com/Marwan-Ahmed-dev/Interna-demo) | Live demo of Interna, a university internship platform: private-CV applications, university-verified companies, and an admin console with audit trail. |
 
 ---
 
